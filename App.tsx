@@ -11,6 +11,10 @@ import {
   SafeAreaProvider,
   useSafeAreaInsets,
 } from 'react-native-safe-area-context';
+import {
+  ReactNativeTracker,
+  ObjectivProvider,
+} from '@objectiv/tracker-react-native';
 
 function App() {
   const isDarkMode = useColorScheme() === 'dark';
@@ -26,13 +30,20 @@ function App() {
 function AppContent() {
   const safeAreaInsets = useSafeAreaInsets();
 
+  const tracker = new ReactNativeTracker({
+    endpoint: 'n/a',
+    applicationId: `test`,
+  //   plugins: [new ContextsFromReactNavigationPlugin({ navigationContainerRef })],
+  });
   return (
-    <View style={styles.container}>
-      <NewAppScreen
-        templateFileName="App.tsx"
-        safeAreaInsets={safeAreaInsets}
-      />
-    </View>
+    <ObjectivProvider tracker={tracker}>
+      <View style={styles.container}>
+        <NewAppScreen
+          templateFileName="App.tsx"
+          safeAreaInsets={safeAreaInsets}
+        />
+      </View>
+   </ObjectivProvider>
   );
 }
 

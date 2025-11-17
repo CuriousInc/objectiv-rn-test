@@ -10,9 +10,12 @@
     "test": "jest"
   },
   "dependencies": {
+    "@objectiv/plugin-identity-context": "^0.0.26",
+    "@objectiv/plugin-react-navigation": "^0.0.26",
+    "@objectiv/tracker-react-native": "^0.0.26",
+    "@react-native/new-app-screen": "0.82.1",
     "react": "19.1.1",
     "react-native": "0.82.1",
-    "@react-native/new-app-screen": "0.82.1",
     "react-native-safe-area-context": "^5.5.2"
   },
   "devDependencies": {
