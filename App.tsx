@@ -11,8 +11,8 @@ import {
   SafeAreaProvider,
   useSafeAreaInsets,
 } from 'react-native-safe-area-context';
-import {
-  ReactNativeTracker,
+
+import ReactNativeTracker, {
   ObjectivProvider,
 } from '@objectiv/tracker-react-native';
 
@@ -22,7 +22,7 @@ function App() {
   return (
     <SafeAreaProvider>
       <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
-      <AppContent />
+//       <AppContent />
     </SafeAreaProvider>
   );
 }
